@@ -1,0 +1,282 @@
+[ALERT] 2026-03-15 13:31:45.219954 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'datarouter.ol.epicgames.com.'
+[ALERT] 2026-03-15 13:31:45.368484 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'datarouter.ol.epicgames.com.'
+[ALERT] 2026-03-15 13:31:45.850098 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IP / UDP / DNS Qry b'account-public-service-prod.ak.epicgames.com.'
+[ALERT] 2026-03-15 13:31:46.015687 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IP / UDP / DNS Qry b'account-public-service-prod.ak.epicgames.com.'
+[ALERT] 2026-03-15 13:31:58.711112 | INTRUSION DETECTED | Confidence: 0.91 | Ether / IPv6 / ICMPv6ND_RA / ICMPv6NDOptSrcLLAddr / ICMPv6NDOptMTU / ICMPv6NDOptPrefixInfo / ICMPv6 Neighbor Discovery Option - Recursive DNS Server Option 2409:40f2:349:dd08::c5
+[ALERT] 2026-03-15 13:32:01.179994 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IP / UDP / DNS Qry b'launcher-public-service-prod06.ol.epicgames.com.'
+[ALERT] 2026-03-15 13:32:01.298881 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IP / UDP / DNS Qry b'launcher-public-service-prod06.ol.epicgames.com.'
+[ALERT] 2026-03-15 13:32:01.566738 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IP / UDP / DNS Qry b'library-service.live.use1a.on.epicgames.com.'
+[ALERT] 2026-03-15 13:32:01.678468 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IP / UDP / DNS Qry b'library-service.live.use1a.on.epicgames.com.'
+[ALERT] 2026-03-15 13:32:03.104316 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NS / ICMPv6 Neighbor Discovery Option - Source Link-Layer Address d2:68:f2:15:65:2e
+[ALERT] 2026-03-15 13:32:03.219629 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NA / ICMPv6 Neighbor Discovery Option - Destination Link-Layer Address f4:4e:b4:f8:eb:23
+[ALERT] 2026-03-15 13:32:27.225665 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NS / ICMPv6 Neighbor Discovery Option - Source Link-Layer Address d2:68:f2:15:65:2e
+[ALERT] 2026-03-15 13:32:27.410052 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NA / ICMPv6 Neighbor Discovery Option - Destination Link-Layer Address f4:4e:b4:f8:eb:23
+[ALERT] 2026-03-15 13:32:33.137857 | INTRUSION DETECTED | Confidence: 0.78 | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:32:33.247990 | INTRUSION DETECTED | Confidence: 0.78 | Ether / ARP is at d2:68:f2:15:65:2e says 10.109.20.30
+[ALERT] 2026-03-15 13:32:48.345324 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'settings-win.data.microsoft.com.'
+[ALERT] 2026-03-15 13:32:48.525477 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'settings-win.data.microsoft.com.'
+[ALERT] 2026-03-15 13:32:49.017884 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'v10.events.data.microsoft.com.'
+[ALERT] 2026-03-15 13:32:49.167675 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'v10.events.data.microsoft.com.'
+[ALERT] 2026-03-15 13:32:49.540265 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'tas02.cws.update.microsoft.com.'
+[ALERT] 2026-03-15 13:32:49.670814 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'tas02.cws.update.microsoft.com.'
+[ALERT] 2026-03-15 13:32:51.775189 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NS / ICMPv6 Neighbor Discovery Option - Source Link-Layer Address d2:68:f2:15:65:2e
+[ALERT] 2026-03-15 13:32:51.951585 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NA / ICMPv6 Neighbor Discovery Option - Destination Link-Layer Address f4:4e:b4:f8:eb:23
+[ALERT] 2026-03-15 13:32:53.603328 | INTRUSION DETECTED | Confidence: 0.78 | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:32:53.796402 | INTRUSION DETECTED | Confidence: 0.78 | Ether / ARP is at f4:4e:b4:f8:eb:23 says 10.109.20.252
+[ALERT] 2026-03-15 13:32:56.750646 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'v10.events.data.microsoft.com.'
+[ALERT] 2026-03-15 13:32:56.924287 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'v10.events.data.microsoft.com.'
+[ALERT] 2026-03-15 13:33:01.483975 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'v10.events.data.microsoft.com.'
+[ALERT] 2026-03-15 13:33:01.678204 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'v10.events.data.microsoft.com.'
+[ALERT] 2026-03-15 13:33:09.158835 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'ws.chatgpt.com.'
+[ALERT] 2026-03-15 13:33:09.374729 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'ws.chatgpt.com.'
+[ALERT] 2026-03-15 13:33:09.606938 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'ws.chatgpt.com.'
+[ALERT] 2026-03-15 13:33:16.829213 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IP / UDP / DNS Qry b'193918-ipv4fdsmte.gr.global.aa-rt.sharepoint.com.'
+[ALERT] 2026-03-15 13:33:17.020256 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IP / UDP / DNS Qry b'193918-ipv4fdsmte.gr.global.aa-rt.sharepoint.com.'
+[ALERT] 2026-03-15 13:33:17.608868 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NS / ICMPv6 Neighbor Discovery Option - Source Link-Layer Address d2:68:f2:15:65:2e
+[ALERT] 2026-03-15 13:33:17.786704 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NA / ICMPv6 Neighbor Discovery Option - Destination Link-Layer Address f4:4e:b4:f8:eb:23
+[ALERT] 2026-03-15 13:33:28.636265 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IP / UDP / DNS Qry b'watson.events.data.microsoft.com.'
+[ALERT] 2026-03-15 13:33:28.745321 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IP / UDP / DNS Qry b'watson.events.data.microsoft.com.'
+[ALERT] 2026-03-15 13:33:33.832419 | INTRUSION DETECTED | Confidence: 0.78 | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:33:33.992717 | INTRUSION DETECTED | Confidence: 0.78 | Ether / ARP is at f4:4e:b4:f8:eb:23 says 10.109.20.252
+[ALERT] 2026-03-15 13:33:34.532630 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'v10.events.data.microsoft.com.'
+[ALERT] 2026-03-15 13:33:34.725096 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'v10.events.data.microsoft.com.'
+[ALERT] 2026-03-15 13:33:36.368828 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'officeclient.microsoft.com.'
+[ALERT] 2026-03-15 13:33:36.537331 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'officeclient.microsoft.com.'
+[ALERT] 2026-03-15 13:33:37.060907 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'outlook.office365.com.'
+[ALERT] 2026-03-15 13:33:37.218293 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'outlook.office365.com.'
+[ALERT] 2026-03-15 13:33:37.705633 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'login.live.com.'
+[ALERT] 2026-03-15 13:33:37.882088 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'login.live.com.'
+[ALERT] 2026-03-15 13:33:38.330945 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'substrate.office.com.'
+[ALERT] 2026-03-15 13:33:38.490436 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'substrate.office.com.'
+[ALERT] 2026-03-15 13:33:43.880677 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IPv6 / UDP / DNS Qry b'optimizationguide-pa.googleapis.com.'
+[ALERT] 2026-03-15 13:33:44.092484 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IPv6 / UDP / DNS Qry b'optimizationguide-pa.googleapis.com.'
+[ALERT] 2026-03-15 13:33:44.313682 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IPv6 / UDP / DNS Qry b'optimizationguide-pa.googleapis.com.'
+[ALERT] 2026-03-15 13:33:48.569593 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NS / ICMPv6 Neighbor Discovery Option - Source Link-Layer Address d2:68:f2:15:65:2e
+[ALERT] 2026-03-15 13:33:48.691294 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NA / ICMPv6 Neighbor Discovery Option - Destination Link-Layer Address f4:4e:b4:f8:eb:23
+[ALERT] 2026-03-15 13:33:49.582883 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'www.msftconnecttest.com.'
+[ALERT] 2026-03-15 13:33:49.769915 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'ipv6.msftconnecttest.com.'
+[ALERT] 2026-03-15 13:33:49.967594 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'www.msftconnecttest.com.'
+[ALERT] 2026-03-15 13:33:50.156014 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'ipv6.msftconnecttest.com.'
+[ALERT] 2026-03-15 13:33:50.960411 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NS / ICMPv6 Neighbor Discovery Option - Source Link-Layer Address f4:4e:b4:f8:eb:23
+[ALERT] 2026-03-15 13:33:51.097627 | INTRUSION DETECTED | Confidence: 0.83 | Ether / IPv6 / ICMPv6 Neighbor Discovery - Neighbor Advertisement (tgt: 2409:40f2:349:dd08::c5)
+[ALERT] 2026-03-15 13:33:51.247809 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'media-blr1-2.cdn.whatsapp.net.'
+[ALERT] 2026-03-15 13:33:51.388185 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'media-blr1-2.cdn.whatsapp.net.'
+[ALERT] 2026-03-15 13:33:51.499527 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'media-blr1-2.cdn.whatsapp.net.'
+[ALERT] 2026-03-15 13:33:56.351176 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'web.whatsapp.com.'
+[ALERT] 2026-03-15 13:33:56.470721 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'web.whatsapp.com.'
+[ALERT] 2026-03-15 13:33:56.622196 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'web.whatsapp.com.'
+[ALERT] 2026-03-15 13:33:58.827440 | INTRUSION DETECTED | Confidence: 0.78 | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:33:58.935633 | INTRUSION DETECTED | Confidence: 0.78 | Ether / ARP is at d2:68:f2:15:65:2e says 10.109.20.30
+[ALERT] 2026-03-15 13:34:13.631401 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NS / ICMPv6 Neighbor Discovery Option - Source Link-Layer Address d2:68:f2:15:65:2e
+[ALERT] 2026-03-15 13:34:13.748718 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NA / ICMPv6 Neighbor Discovery Option - Destination Link-Layer Address f4:4e:b4:f8:eb:23
+[ALERT] 2026-03-15 13:34:22.356806 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'v10.events.data.microsoft.com.'
+[ALERT] 2026-03-15 13:34:22.529410 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'v10.events.data.microsoft.com.'
+[ALERT] 2026-03-15 13:34:24.984056 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'v20.events.data.microsoft.com.'
+[ALERT] 2026-03-15 13:34:25.145466 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'v20.events.data.microsoft.com.'
+[ALERT] 2026-03-15 13:34:26.041188 | INTRUSION DETECTED | Confidence: 0.78 | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:34:26.191531 | INTRUSION DETECTED | Confidence: 0.78 | Ether / ARP is at f4:4e:b4:f8:eb:23 says 10.109.20.252
+[ALERT] 2026-03-15 13:34:38.276952 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NS / ICMPv6 Neighbor Discovery Option - Source Link-Layer Address d2:68:f2:15:65:2e
+[ALERT] 2026-03-15 13:34:38.432622 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NA / ICMPv6 Neighbor Discovery Option - Destination Link-Layer Address f4:4e:b4:f8:eb:23
+[ALERT] 2026-03-15 13:35:22.294541 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IP / UDP / DNS Qry b'193918-ipv4mte.gr.global.aa-rt.sharepoint.com.'
+[ALERT] 2026-03-15 13:35:22.458366 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IP / UDP / DNS Qry b'193918-ipv4mte.gr.global.aa-rt.sharepoint.com.'
+[ALERT] 2026-03-15 13:35:22.724352 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IPv6 / UDP / DNS Qry b'193918-ipv4mte.gr.global.aa-rt.sharepoint.com.'
+[ALERT] 2026-03-15 13:35:23.205260 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NS / ICMPv6 Neighbor Discovery Option - Source Link-Layer Address f4:4e:b4:f8:eb:23
+[ALERT] 2026-03-15 13:35:23.373809 | INTRUSION DETECTED | Confidence: 0.83 | Ether / IPv6 / ICMPv6 Neighbor Discovery - Neighbor Advertisement (tgt: 2409:40f2:349:dd08::c5)
+[ALERT] 2026-03-15 13:35:23.532391 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'dit.whatsapp.net.'
+[ALERT] 2026-03-15 13:35:23.660633 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'dit.whatsapp.net.'
+[ALERT] 2026-03-15 13:35:23.771935 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'dit.whatsapp.net.'
+[ALERT] 2026-03-15 13:35:25.142431 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NS / ICMPv6 Neighbor Discovery Option - Source Link-Layer Address d2:68:f2:15:65:2e
+[ALERT] 2026-03-15 13:35:25.305177 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NA / ICMPv6 Neighbor Discovery Option - Destination Link-Layer Address f4:4e:b4:f8:eb:23
+[ALERT] 2026-03-15 13:35:25.502393 | INTRUSION DETECTED | Confidence: 0.78 | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:35:25.676706 | INTRUSION DETECTED | Confidence: 0.78 | Ether / ARP is at d2:68:f2:15:65:2e says 10.109.20.30
+[ALERT] 2026-03-15 13:35:32.577448 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NS / ICMPv6 Neighbor Discovery Option - Source Link-Layer Address d2:68:f2:15:65:2e
+[ALERT] 2026-03-15 13:35:32.705076 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NA / ICMPv6 Neighbor Discovery Option - Destination Link-Layer Address f4:4e:b4:f8:eb:23
+[ALERT] 2026-03-15 13:35:46.655114 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'dns.msftncsi.com.'
+[ALERT] 2026-03-15 13:36:14.848116 | INTRUSION DETECTED | Confidence: 0.78 | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:36:15.023608 | INTRUSION DETECTED | Confidence: 0.78 | Ether / ARP is at d2:68:f2:15:65:2e says 10.109.20.30
+[ALERT] 2026-03-15 13:36:22.053878 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NS / ICMPv6 Neighbor Discovery Option - Source Link-Layer Address d2:68:f2:15:65:2e
+[ALERT] 2026-03-15 13:36:22.226047 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NA / ICMPv6 Neighbor Discovery Option - Destination Link-Layer Address f4:4e:b4:f8:eb:23
+[ALERT] 2026-03-15 13:36:24.311467 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'analytics.apis.mcafee.com.'
+[ALERT] 2026-03-15 13:36:24.474252 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'analytics.apis.mcafee.com.'
+[ALERT] 2026-03-15 13:36:33.069286 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'activity.windows.com.'
+[ALERT] 2026-03-15 13:36:33.229376 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'activity.windows.com.'
+[ALERT] 2026-03-15 13:36:34.100102 | INTRUSION DETECTED | Confidence: 0.78 | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:36:34.268835 | INTRUSION DETECTED | Confidence: 0.78 | Ether / ARP is at d2:68:f2:15:65:2e says 10.109.20.30
+[ALERT] 2026-03-15 13:36:34.448147 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NS / ICMPv6 Neighbor Discovery Option - Source Link-Layer Address d2:68:f2:15:65:2e
+[ALERT] 2026-03-15 13:36:34.612396 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NA / ICMPv6 Neighbor Discovery Option - Destination Link-Layer Address f4:4e:b4:f8:eb:23
+[ALERT] 2026-03-15 13:36:35.538810 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IPv6 / UDP / DNS Qry b'optimizationguide-pa.googleapis.com.'
+[ALERT] 2026-03-15 13:36:35.702440 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IPv6 / UDP / DNS Qry b'optimizationguide-pa.googleapis.com.'
+[ALERT] 2026-03-15 13:36:35.854785 | INTRUSION DETECTED | Confidence: 0.54 | Ether / IPv6 / UDP / DNS Qry b'optimizationguide-pa.googleapis.com.'
+[ALERT] 2026-03-15 13:36:40.203802 | INTRUSION DETECTED | Confidence: 0.84 | Ether / IPv6 / ICMPv6ND_NS / ICMPv6 Neighbor Discovery Option - Source Link-Layer Address f4:4e:b4:f8:eb:23
+[ALERT] 2026-03-15 13:36:40.367130 | INTRUSION DETECTED | Confidence: 0.83 | Ether / IPv6 / ICMPv6 Neighbor Discovery - Neighbor Advertisement (tgt: 2409:40f2:349:dd08::c5)
+[ALERT] 2026-03-15 13:36:45.162427 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'datarouter.ol.epicgames.com.'
+[ALERT] 2026-03-15 13:36:45.345750 | INTRUSION DETECTED | Confidence: 0.53 | Ether / IP / UDP / DNS Qry b'datarouter.ol.epicgames.com.'
+[ALERT] 2026-03-15 13:37:13.217669 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:38:31.660322 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:39:06.199930 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:39:40.267421 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:40:33.672397 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:41:03.173605 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:41:13.713632 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:41:42.256191 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:42:14.310299 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:42:31.709199 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:43:39.853806 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:43:53.699148 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:44:33.066724 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:44:54.296238 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:45:13.648443 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:45:29.333229 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:45:29.477074 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:45:29.479622 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:45:29.588054 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:45:36.971320 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:45:39.485023 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:45:39.610194 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:45:39.626321 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:45:40.515122 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:45:49.699222 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:45:49.842321 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:45:49.866585 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:45:50.705838 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:45:52.219294 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:45:52.221639 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:45:59.918646 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:46:00.088651 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:46:00.099518 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:46:00.906059 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:46:10.028158 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:46:10.211151 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:46:10.222778 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:46:11.051430 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:46:20.155846 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:46:20.330199 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:46:20.342021 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:46:21.186256 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:46:22.555951 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:46:22.604685 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:46:30.260853 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:46:30.433472 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:46:30.433743 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:46:31.305322 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:46:39.717112 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:46:40.399204 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:46:40.583914 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:46:41.409992 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:46:50.506004 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:46:50.674731 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:46:50.675498 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:46:51.525366 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:47:00.623492 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:47:00.774290 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:47:00.776394 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:47:01.657636 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:47:12.680314 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:47:12.690964 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:47:37.643694 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:47:37.646910 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:47:53.654323 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:48:19.583540 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:48:33.704780 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:48:45.708568 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:49:13.690171 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:49:47.956905 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:50:03.076364 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:50:19.456062 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:50:31.183508 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:51:06.784407 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:51:26.514513 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:52:11.471038 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:52:34.178190 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:52:57.256541 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:53:12.231284 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:54:23.667092 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:54:36.704477 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:54:36.799364 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:54:52.272383 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:54:52.442784 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:54:56.872018 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:55:02.478914 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:55:02.616096 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:55:12.630976 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:55:12.633129 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:55:12.751509 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:55:12.752448 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:55:22.742991 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:55:22.748868 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:55:22.878742 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:55:22.887362 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:55:28.106162 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:55:32.919822 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:55:33.091410 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:55:33.096359 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:55:41.726985 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:55:43.039162 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:55:43.039880 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:55:43.194085 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:55:43.196832 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:55:53.177637 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:55:53.178268 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:55:53.334322 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:56:03.287213 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:56:03.353371 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:56:03.459858 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:56:03.522420 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:56:06.670708 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:56:06.673488 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 13:56:13.451720 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:56:13.453429 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:56:13.630823 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:56:21.843085 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:56:21.890175 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:56:23.605413 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:56:23.613296 | ICMP FLOOD / PING SWEEP | Confidence: 1.00 | Source: 10.109.20.252 | Ether / IP / ICMP 10.109.20.252 > 10.109.20.30 echo-request 0 / Raw
+[ALERT] 2026-03-15 13:56:23.732810 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:56:23.742684 | INTRUSION DETECTED | Confidence: 1.00 | Source: 10.109.20.30 | Ether / IP / ICMP 10.109.20.30 > 10.109.20.252 echo-reply 0 / Raw
+[ALERT] 2026-03-15 13:57:03.670107 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:57:03.673499 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:57:43.685577 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:58:23.665300 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 13:59:40.699084 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 14:00:17.942371 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 14:00:48.647944 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 14:01:42.687312 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 14:02:49.966673 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 14:16:19.084214 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 14:16:54.649898 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 14:17:06.145121 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 14:17:46.138097 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.30 says 10.109.20.252
+[ALERT] 2026-03-15 14:18:22.512830 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 14:19:23.517279 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 17:43:58.838111 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 17:44:26.543013 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 17:44:55.272226 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 17:45:23.686066 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 17:45:52.320789 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 17:46:21.316201 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 17:46:49.755493 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 17:47:18.731315 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 17:47:47.318954 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 17:48:15.682426 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 17:48:49.751615 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-15 17:49:17.174337 | ARP SPOOFING | Confidence: 0.82 | Source: unknown | Ether / ARP who has 10.109.20.252 says 10.109.20.30
+[ALERT] 2026-03-23 16:48:08.369217 | INTRUSION DETECTED | Confidence: 0.20 | Source: 150.171.41.11 | Ether / IP / TCP 150.171.41.11:https > 10.1.101.197:32650 A / Padding
+[ALERT] 2026-03-23 16:48:14.865894 | INTRUSION DETECTED | Confidence: 0.22 | Source: 10.1.101.197 | Ether / IP / TCP 10.1.101.197:32650 > 150.171.41.11:https A
+[ALERT] 2026-03-23 16:48:16.884915 | INTRUSION DETECTED | Confidence: 0.17 | Source: 52.104.123.25 | Ether / IP / TCP 52.104.123.25:https > 10.1.101.197:32651 A / Padding
+[ALERT] 2026-03-23 16:48:37.079829 | INTRUSION DETECTED | Confidence: 0.14 | Source: 10.1.101.197 | Ether / IP / TCP 10.1.101.197:64742 > 104.208.16.88:https A
+[ALERT] 2026-03-23 16:48:48.006771 | INTRUSION DETECTED | Confidence: 0.22 | Source: 10.1.101.197 | Ether / IP / TCP 10.1.101.197:32650 > 150.171.41.11:https A / Raw
+[ALERT] 2026-03-23 16:48:49.083422 | INTRUSION DETECTED | Confidence: 0.20 | Source: 150.171.41.11 | Ether / IP / TCP 150.171.41.11:https > 10.1.101.197:32650 A / Padding
+[ALERT] 2026-03-23 16:48:59.381574 | INTRUSION DETECTED | Confidence: 0.20 | Source: 150.171.41.11 | Ether / IP / TCP 150.171.41.11:https > 10.1.101.197:60587 A / Padding
+[ALERT] 2026-03-23 16:49:00.951351 | INTRUSION DETECTED | Confidence: 0.21 | Source: 10.1.101.197 | Ether / IP / TCP 10.1.101.197:60587 > 150.171.41.11:https A / Raw
+[ALERT] 2026-03-23 16:49:09.692192 | INTRUSION DETECTED | Confidence: 0.21 | Source: 150.171.41.11 | Ether / IP / TCP 150.171.41.11:https > 10.1.101.197:60587 A / Padding
+[ALERT] 2026-03-23 16:49:15.961815 | INTRUSION DETECTED | Confidence: 0.20 | Source: 10.1.101.197 | Ether / IP / TCP 10.1.101.197:32650 > 150.171.41.11:https A
+[ALERT] 2026-03-23 16:49:20.232878 | INTRUSION DETECTED | Confidence: 0.21 | Source: 150.171.41.11 | Ether / IP / TCP 150.171.41.11:https > 10.1.101.197:60587 A / Raw
+[ALERT] 2026-03-23 16:49:22.979975 | INTRUSION DETECTED | Confidence: 0.20 | Source: 52.104.123.25 | Ether / IP / TCP 52.104.123.25:https > 10.1.101.197:32651 A / Padding
+[ALERT] 2026-03-23 16:49:32.202883 | INTRUSION DETECTED | Confidence: 0.16 | Source: 10.1.101.197 | Ether / IP / TCP 10.1.101.197:57083 > 172.217.24.3:https PA / Raw
+[ALERT] 2026-03-23 16:49:37.135331 | INTRUSION DETECTED | Confidence: 0.20 | Source: 172.217.24.3 | Ether / IP / TCP 172.217.24.3:https > 10.1.101.197:57083 A / Padding
+[ALERT] 2026-03-23 16:49:42.292138 | INTRUSION DETECTED | Confidence: 0.20 | Source: 10.1.101.197 | Ether / IP / TCP 10.1.101.197:57083 > 172.217.24.3:https A / Raw
+[ALERT] 2026-03-23 16:49:48.795526 | INTRUSION DETECTED | Confidence: 0.20 | Source: 172.217.24.3 | Ether / IP / TCP 172.217.24.3:https > 10.1.101.197:57083 A / Padding
+[ALERT] 2026-03-23 16:49:52.385873 | INTRUSION DETECTED | Confidence: 0.20 | Source: 10.1.101.197 | Ether / IP / TCP 10.1.101.197:57083 > 172.217.24.3:https A / Raw
+[ALERT] 2026-03-23 16:50:02.610967 | INTRUSION DETECTED | Confidence: 0.20 | Source: 10.1.101.197 | Ether / IP / TCP 10.1.101.197:57083 > 172.217.24.3:https A / Raw
+[ALERT] 2026-03-23 16:50:09.132892 | INTRUSION DETECTED | Confidence: 0.20 | Source: 172.217.24.3 | Ether / IP / TCP 172.217.24.3:https > 10.1.101.197:57083 A / Padding
+[ALERT] 2026-03-23 16:50:19.133901 | INTRUSION DETECTED | Confidence: 0.20 | Source: 172.217.24.3 | Ether / IP / TCP 172.217.24.3:https > 10.1.101.197:57083 A / Padding
