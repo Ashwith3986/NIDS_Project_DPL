@@ -1,3 +1,5 @@
 *.pcap
 logs/
 *.csv
+__pycache__/
+*.pyc
